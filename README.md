@@ -1,9 +1,16 @@
 # app-settings-guide
 
+[English](README.md) · [简体中文](README.zh-CN.md)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Swift 6](https://img.shields.io/badge/Swift-6.0-orange.svg)](https://swift.org)
+[![iOS 17+](https://img.shields.io/badge/iOS-17%2B-blue.svg)](https://developer.apple.com/ios/)
+[![Claude Code Skill](https://img.shields.io/badge/Claude_Code-Skill-8A63D2.svg)](https://docs.claude.com/en/docs/claude-code)
+
 > Interactive [Claude Code](https://docs.claude.com/en/docs/claude-code) skill for building **iOS SwiftUI settings / preferences / about** screens. Asks which capabilities you want, collects the inputs (App Store ID, support email, legal URLs…), writes a plan, then drops in a self-contained `SettingsKit.swift` and assembles the screen.
 
 <p align="center">
-  <img src="screenshot.png" alt="SettingsScreen running in iPhone Simulator" width="320">
+  <img src="screenshot.png" alt="SettingsScreen running in iPhone Simulator" width="360">
 </p>
 
 ## What you get
